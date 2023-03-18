@@ -1,4 +1,4 @@
-# UwU++, the next generation esoteric language
+# UwU++. the next generation esoteric language.
 Created by 
 [Deltaphish](https://github.com/Deltaphish/UwUpp),
 documentation re-written by
