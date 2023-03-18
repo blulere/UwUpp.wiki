@@ -4,7 +4,7 @@ Created by
 documentation re-written by
 [blulere](https://github.com/blulere)
 
-# Important Information
+## Important Information
 
 - This is simply an extended documentation of the UwU++ language. **This is NOT documentation of the features of the uwupp all-in-one binary provided in the folders.** That is just my implementation of the UwU++ language.
 - This is my first time documenting a programming language, and I'm just doing it based on what I think is the most wanted in programming languages. Feel free to contribute to my annotations if you notice anything bad, or just meh.
@@ -13,10 +13,10 @@ documentation re-written by
 - If anyone is willing to make syntax highlighting before I get a chance to, go ahead. So far I'm depending on 89netraM's syntax highlighting, which doesn't have all my UwU++ contributions, but works well as a baseline.
 - On the topic of contributions, **feel free to contribute to my ideas**. Object orientation, booleans and some other things I'm not familliar with are simply brainstorms I did and don't have to stay if the general consensus says otherwise.
 
-# Updates
+## Updates
 
-18.03.2023 - i just found out about the uwu++ wiki. im dumb as hell. so now i'm rewriting everything as wiki pages. dog gamnit
+18.03.2023 - i just found out about the uwu++ wiki. im dumb as hell
 
-# Stay UwUthonic
+## Stay UwUthonic
 
 Every object in UwU++ *must* follow the naming conventions of UwUspeak in order to stay UwUthonic! *More on that soon, maybe.*
