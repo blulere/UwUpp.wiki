@@ -232,3 +232,24 @@ Functions give the functional programming paradigm to UwU++, which lets the prog
 `new_pewson("Jane Dow")` - Use `new_pewson` and override the default value `name` with `"Jane Dow"`, still keeping the default `age` value.
 
 `new_pewson(name iws "Jane Dow", age iws nuw)` - Use `new_pewson` and override the default values with custom values completely. This works regardless of order, *however*, function parameters in non-order must be listed after function parameters in the right order.
+
+# String Literals
+
+`"Hewwo, wowwd!"` This is a simple single-line string literal. This also evaluates to true, kinda.
+
+You can add variables inside of strings like this: `"Hewwo, ${wowwd}!"`
+
+This will convert what's in `wowwd` to a `stwing` (unless it's static, then it crashes) and modifies the string as if it were an expression. So, if `wowwd` was `"23"`, the resulting string would be `"Hewwo, 23!"`.
+
+```
+"""Hewwo,
+wowwd!"""
+```
+This is a simple multi-line string literal, which also evaluates to true.
+- Make sure that multi-line strings have no indentation inside of the speech marks, or the indentation will be included in the string.
+
+You can also use variables inside of multi-line strings the same way:
+```
+"""Hewwo,
+${wowwd}!"""
+```
