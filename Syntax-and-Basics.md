@@ -104,6 +104,14 @@ Operators are quite straight-forward, and work the same as basically any other l
 
 `3 equaw to 2 pwus 1` - Evaluates to true, because 2+1=3, and 3 is 3.
 
+## Logic
+
+`and` is and.
+
+`ow` is or.
+
+`nyot` is not.
+
 ## ...or equal to
 
 'Or equal to's, like the `else if` statement in many programming languaes, is completely syntactic sugar. It uses a combination of something `than`, `ow`, and `eqwaw to`. **But you have to be careful...**
@@ -194,13 +202,20 @@ In this mammoth of a for loop, the variable `i` is assigned `0`. For as long as 
 I if, therefore I else.
 
 `If` statements are written similarly to `for` statements, except with one less OwO.
+
+Here is an example of an if-elseif-else statement.
 ```
 *notices a gweatew than b*
     UwU do something?
-    nuzzels(a pwus b)
-stawp
+    nuzzles(a pwus b)
+ewse *notices b gweatew than a*
+    UwU do something else?
+    nuzzles(a twimes b)
+ewse
+    UwU do another thing?
+    nuzzles("It's nyone of these things!")
 ```
-If `a` is bigger than `b`, the code inside of the block will run. If not, then nothing will happen. In this case, the code will print the result of `a` plus `b`.
+If `a` is bigger than `b`, the code inside of the block will run. If not, then it will check if `b` is greater than `a`. If it is the code will print `a` multiplied by `b`. If that also fails, it prints the last block's message. In this case, the code will print the result of `a` plus `b`.
 
 # Functions
 
