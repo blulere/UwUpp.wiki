@@ -1,6 +1,5 @@
 # Basics
 The absolute fundamentals of UwU++.
-<!-- Basically the equivalent of 'Day 1 Python for Beginners' knowledge, and by beginners, I mean 'still using the IDLE' beginners. -->
 
 # Comments
 The elusive single-line comment.
@@ -126,6 +125,7 @@ Variables store data in memory addresses.
 version of UwU++ does not follow that, it's up to you how you implement these features, just try not to add anything undocumented
 
 Variables can be `int`, `fwoat`, `doubwe` and `boowean`.
+Every variable can also be `nuww`, usually reserved for it being an error, until proper error handling is implemented.
 
 You do not need to specify the type of variable when defining one, but you can use a type annotation to create a static variable, more on that later...
 
