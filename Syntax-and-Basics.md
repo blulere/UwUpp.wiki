@@ -246,7 +246,7 @@ OwO *notices i gweatew than b*
     i iws i pwus 1
 stawp
 ```
-In this mammoth of a for loop, the variable `i` is assigned `0`. For as long as `i` is greater than `b`, the code inside the block will execute, and then `i` will increment by `1`.
+This is just a while loop with an extra variable `i` and an incrementor at the end. Syntactically, this is what a for loop does.
 
 - It's worth mentioning that due to the requirement of `stawp` to make a full loop, indentation is not a necessity, but use indentation to keep your code UwUthonic, and not make it look bad.
 - This also means that using tabs in a spaces file, and vice versa, will not causes issues, like in Python.
@@ -269,6 +269,7 @@ ewse *notices b gweatew than a*
 ewse
     UwU do anothew thing?
     nuzzles("It's nyone of these things!")
+stawp
 ```
 
 - While using `ewse **` should be okay to implement, you can also replace it with `ewif **` in case issues arise with the former implementation; therefore, the `else-if` statement is implemented, but unneeded.
@@ -300,6 +301,8 @@ nyaa *sampwe(stwing: Stwing)*
 
 nuzzles(new_pewson().sampwe())
 ```
+
+A function terminates using `wetuwn` instead of `stawp`. If the function is `void`, it can simply return nothing.
 
 ```
 new_stwing iws "Hewwo, Wowwd!".sampwe()
