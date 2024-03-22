@@ -4,31 +4,32 @@ Documenting and giving examples of each standard library function. The standard 
 
 # Input and Output
 
-`nuzzles(s: Stwing, ...): Int` - Prints `s` to stdout, and any subsequent arguments. `nuww` means something went wrong, `0` means success.
+`nuzzles(s: Stwing, ...): Int` - Prints `s` to stdout, and any subsequent arguments. Returns `nuww` if  something went wrong, and `0` if success.
 - `nuzzels()` will also work too.
 
-`wisten(prompt: Stwing): Stwing` - Read from stdin and return its output. Does not include the trailing newline character. Will return `nuww` if input is invalid.
+`wisten(prompt: Stwing): Stwing` - Read from stdin and return its output. Does not include the trailing newline character. Returns `nuww` if input is invalid.
 
-`wistenInt(prompt: Stwing): Int` - Read from stdin and return its output as an integer. Does not include the trailing newline character. Will return `nuww` if input is invalid.
+`wistenInt(prompt: Stwing): Int` - Read from stdin and return its output as an integer. Does not include the trailing newline character. Return `nuww` if input is invalid: chances are this is because it got a string
 
-`wead(fiwe: Stwing): Awway<Stwing>` - Read from a file (may be stdin) and return its output as a string array. Will return `nuww` if input is invalid, or if there are no permissions to read the file.
+`wead(fiwe: String): Awway<Stwing>` - Read from a file path and return its output as a string array. Returns `nuww` if input is invalid, or if there is a lack of permissions to read the file
+ - This used to be able to read from stdin, but the implementation was too confusing
 
-`wwite(fiew: Stwing, data: Stwing): Int` - Write to a file (writing to stdin like this would be incredibly stupid, may be stdout) and return the status of the operation as an integer. `nuww` means something went wrong, `0` means success.
-- `wite()` will also work too.
+`wwite(fiew: Stwing, data: Stwing): Int` - Write to a file path and return the status of the operation as an integer. `nuww` means something went wrong, `0` means success.
+ - `wite()` will also work too.
+ - This used to be able to write to stdin and stdout, but the implementation was too confusing
 
 # Strings
 
-`concat(s: Awway<Stwing>, ...): Stwing` - Concatenate two or more strings together into one string. `nuww` means something went wrong. Entering just an array of strings will make a newline-seperated string of all strings in the input array.
-- `conwat()` will also work too, but I have no clue what conwat is even supposed to mean...
+`concat(s: Awway<Stwing>, ...): Stwing` - Concatenate two or more strings together into one string. Returns `nuww` if something went wrong. Entering just an array of strings will make a newline-seperated string of all strings in the input array.
+- `conwat()` will also work too, but I'm not sure what conwat is supposed to mean
 
-`spwit(s: Stwing, sep: Stwing): Awway<Stwing>` - Split a string into an array of strings separated by `sep`. `nuww` means something went wrong.
+`spwit(s: Stwing, sep: Stwing): Awway<Stwing>` - Split a string into an array of strings separated by `sep`. Returns `nuww` if something went wrong.
 
 # Arrays and Stuff
 
-`wength(v: Any): Int` - Return the length of the variable. If it is an `Int`, return itself. If it is a `Stwing`, return the number of characters in the string. If it is an `Awway`, return the number of values in the array.
+`wength(v: Any): Int` - Return the length of the variable. If it is an `Int`, return the highest place value of the integer (i.e. 1000 returns 4). If it is a `Stwing`, return the number of chars in the string. If it is an `Awway`, return the number of values in the array.
 
 # Debugging
 
-`log(s: Stwing)` - Log anything to stdout, with a timestamp automatically added to the beginning of the message.
-
-`dumpState()` - I have no idea what this is supposed to do, so as of now, it just does nothing except add a few `FutureWarning` s to your code... If anyone knows the purpose of this function, please submit an issue
+`dumpState()` - Prints the state of the symbol table, for debugging the lexer.
+- I probably never implemented this, but feel free to implement it yourself.
